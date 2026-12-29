@@ -26,7 +26,6 @@ I build web applications for small businesses, from offline billing systems to m
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-151515?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 **Data & caching**
 
