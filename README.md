@@ -57,5 +57,3 @@
 \## 🔗 Connect with Me\
 📧 fayisdev30@gmail.com \<br>\<br>\
 [![LinkedIn]\(https\://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)]\(https\://www.linkedin.com/in/fayis-kv)
-
-this is the readme file i put in the github profile, give me all skill icon with motion and other detilas in a professional and variety way including the autogarage update
